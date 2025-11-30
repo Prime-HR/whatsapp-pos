@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NOMORE</string>
+    <string name="title_activity_main">NOMORE</string>
+    <string name="package_name">Ghana.nomore</string>
+    <string name="custom_url_scheme">Ghana.nomore</string>
+</resources>
