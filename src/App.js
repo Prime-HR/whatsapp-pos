@@ -4,7 +4,6 @@ import {
   Package, 
   History, 
   Send, 
-  Camera, 
   Trash2, 
   Plus, 
   Minus, 
@@ -24,14 +23,11 @@ import {
   Shield,
   Users,
   Download,
-  Upload,
   LogOut,
   LogIn,
   Eye,
   EyeOff,
-  Lock,
   Barcode,
-  QrCode,
   Scan,
   Truck,
   PackageOpen,
@@ -164,7 +160,6 @@ const WhatsAppPOSSystem = () => {
   const [customerPhone, setCustomerPhone] = useState('');
   const [notifications, setNotifications] = useState([]);
   const [editingShop, setEditingShop] = useState(null);
-  const [editingWhatsapp, setEditingWhatsapp] = useState(null);
   const [newWhatsappNumber, setNewWhatsappNumber] = useState({ number: '', name: '' });
 
   // New Inventory Management States
@@ -186,7 +181,6 @@ const WhatsAppPOSSystem = () => {
   });
 
   const [inventoryHistory, setInventoryHistory] = useState([]);
-  const videoRef = useRef(null);
   const [scanning, setScanning] = useState(false);
 
   // Get current shop
@@ -269,6 +263,7 @@ const WhatsAppPOSSystem = () => {
       setShowLogin(false);
     };
     demoLogin();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // Login function
