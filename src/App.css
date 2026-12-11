@@ -2396,3 +2396,41 @@ input:checked + .toggle-slider:before {
     grid-template-columns: 1fr;
   }
 }
+/* ---- Inventory, Sales, Analytics, Shops, Users and Settings tabs ---- */
+.section-card h2 { display: flex; align-items: center; gap: 10px; }
+.section-card h3 { display: flex; align-items: center; gap: 8px; color: #1e293b; margin-bottom: 12px; }
+.tab-title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.tab-title-row p { margin-bottom: 20px; }
+.tab-search { margin-bottom: 20px; max-width: 480px; }
+.row-actions { display: flex; gap: 6px; }
+.row-actions .btn-small { gap: 2px; font-size: 0.8rem; font-weight: 600; border: 1px solid #e2e8f0; padding: 6px 8px; }
+.edit-btn:disabled, .btn-secondary:disabled { opacity: 0.5; cursor: not-allowed; }
+.analytics-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 32px; }
+.ranked-main { flex: 1; min-width: 0; }
+.ranked-figures { text-align: right; display: flex; flex-direction: column; }
+.ranked-figures span { font-size: 0.8rem; color: #64748b; }
+.ranked-product .rank { display: flex; align-items: center; }
+.bar { height: 6px; background: #e2e8f0; border-radius: 6px; margin-top: 6px; overflow: hidden; }
+.bar div { height: 100%; background: linear-gradient(90deg, #059669, #10b981); border-radius: 6px; }
+.top-products .subhead { margin-top: 24px; }
+.methods.left { justify-content: flex-start; flex-wrap: wrap; }
+.current-badge.inline { margin-left: 8px; }
+.users-tab .user-actions { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+.users-tab .user-details h4 { margin-bottom: 8px; }
+.user-meta { align-items: center; }
+.whatsapp-management p { margin-bottom: 16px; }
+.shop-details .tab-title-row { margin-bottom: 16px; }
+.form-actions { display: flex; gap: 12px; margin-top: 16px; }
+.btn-secondary { display: inline-flex; align-items: center; gap: 6px; }
+.setting-item h4 { display: flex; align-items: center; gap: 8px; }
+.all-shops h3 { margin-bottom: 8px; }
+
+/* Cart: keep the item list visible when the cart has items (it was squeezed to zero height) */
+.cart-section { overflow-y: auto; }
+.cart-items { flex: 1 0 auto; min-height: 140px; }
+
+@media (max-width: 900px) {
+  .analytics-columns { grid-template-columns: 1fr; }
+  .analytics-grid { grid-template-columns: 1fr; }
+  .users-tab .user-actions { align-items: center; }
+}
